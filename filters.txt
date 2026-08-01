@@ -391,8 +391,6 @@ techolay.net##+js(Vavien.techolay.reaction)
 techolay.net##.message--solution,.message--solution:hover:style(z-index:none!important;position:none!important;box-shadow:none!important;transform:none!important)
 ! user group banner
 techolay.net##.userBanner,.userBanner:hover:style(z-index:none!important;position:none!important;box-shadow:none!important;transform:none!important)
-! gravatar
-||gravatar.com$image,domain=techolay.net
 ! logo
 techolay.net###header .p-header-logo--image img:style(margin-top:-19px!important;margin-bottom:-7px!important)
 techolay.net##.p-header-content:style(padding:0!important)
